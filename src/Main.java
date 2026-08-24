@@ -27,16 +27,14 @@ public class Main {
                 int choice = Integer.parseInt(scanner.nextLine());
 
                 switch (choice) {
+                        //registering a patient
                     case 1:
                         System.out.print("Enter Patient ID: ");
                         String id = scanner.nextLine();
-
                         System.out.print("Enter First Name: ");
                         String fName = scanner.nextLine();
-
                         System.out.print("Enter Last Name: ");
                         String lName = scanner.nextLine();
-
                         System.out.print("Enter Age: ");
                         int age = Integer.parseInt(scanner.nextLine());
 
